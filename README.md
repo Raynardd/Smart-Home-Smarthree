@@ -1,12 +1,12 @@
 # Simulasi Smart Home Cloud IoT dengan Pembatasan Beban Listrik
 
 Proyek Mini Telematika (Topik 9: Simulasi Cloud IoT untuk Smart Home).
-Terakhir diperbarui: 13 November 2026.
+Terakhir diperbarui: 9 Desember 2026.
 
 ## Anggota Kelompok
 1. Vincentius Raynard Thedy (`140810240028`) - Pembatasan beban, pengelolaan GitHub, integrasi akhir
-2. Bagas Anung Bayu Nugraha (`140810240046`) - Logika AC otomatis dan desain dashboard Blynk
-3. Hamdan Arif (`140810240055`) - Lampu otomatis, pengujian latensi dan kestabilan, dokumentasi
+2. Bagas Anung Bayu Nugraha (`140810240046`) - Logika AC otomatis, desain dashboard Blynk, dan widget HTML status aktual
+3. Hamdan Arif (`140810240055`) - Logika lampu otomatis, pengujian fungsional dan tren daya, dokumentasi
 
 ## Tujuan & Arsitektur Sistem
 Proyek ini mensimulasikan sistem Smart Home untuk hunian/apartemen berdaya awal **900 W** (representasi disederhanakan dari golongan 900 VA) menggunakan **ESP32 di Wokwi** yang terhubung ke **Blynk Cloud**.
